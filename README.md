@@ -1,2 +1,2 @@
-# Programaci-n-R
+# Programación-R
 actividades
